@@ -22,3 +22,9 @@ Proyecto diseñado para estudiantes de programación que dan sus primeros pasos 
 │   └── style.css    # Ajustes visuales mínimos complementarios a Bootstrap
 └── js/
     └── app.js       # Lógica didáctica de manipulación del DOM y APIs del BOM
+```
+
+## 👩🏻‍💻 Autor
+
+- Emilse Arias
+
